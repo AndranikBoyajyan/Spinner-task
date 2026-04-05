@@ -1,0 +1,26 @@
+.fortuna,
+.isWined {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+  height: 526px;
+  padding: 24px;
+  border: 2px solid #2e3139;
+  border-radius: 8px;
+  gap: 16px;
+
+  @media (max-width: 1440px) {
+    width: 100%;
+    height: auto;
+    padding: 16px;
+  }
+}
+
+.popup {
+  background-color: #fff;
+}
+
+.isWined {
+  height: 474px;
+  padding: 16px;
+}

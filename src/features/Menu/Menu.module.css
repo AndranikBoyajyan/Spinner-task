@@ -1,0 +1,21 @@
+.menu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100px;
+  font-size: 20px;
+}
+
+.hovered {
+  cursor: pointer;
+}
+
+.hovered:hover {
+  color: #ff0633;
+}
+
+.language {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}

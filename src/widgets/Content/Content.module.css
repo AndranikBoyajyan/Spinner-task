@@ -1,0 +1,21 @@
+.contentWrapper {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  gap: 55px;
+
+  @media (max-width: 1440px) {
+    gap: 30px;
+  }
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    gap: 16px;
+  }
+}
